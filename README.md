@@ -1,6 +1,7 @@
 # Stock Picker
 
-A simple Stock Picker implementation in Ruby. Picks the best buy-sell position, prints array indexes (buy before sell).
+A simple Stock Picker implementation in Ruby. Picks the best buy-sell position, prints array indexes
+ (buy before sell).
 
 ## Usage
 ```bash
